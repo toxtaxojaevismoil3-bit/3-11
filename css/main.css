@@ -1,0 +1,119 @@
+.main_se1_kota_bola{
+    display: flex;
+    flex-direction: column;
+}
+.main_se1_kota_h2{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: #000000;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 40px;
+}
+.main_se1_kota_nevara{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+.main_se1_kota_nev_farzand{
+    width: 290px;
+    height: 302px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.main_se1_farzand_img{
+    width: 290px;
+    height: 163px;
+}
+.se1_kota_nev_farzand_h2{
+    margin: 0 auto;
+    padding-top: 20px;
+    text-align: center;
+    width: 178px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: #000000;
+}
+.main_rasmlar_birlash{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 80px;
+    margin: 0 auto;
+    padding-top: 37px;
+}
+.se1_kota_nev_farzand_p{
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    color: #000000;
+    width: 97px;
+    margin: 0 auto;
+}
+.main_se1_songi_p{
+    color: #76B900;
+}
+.se2_ota{
+    padding-top: 68px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.se2_ota_bola1{
+    width: 704px;
+    height: 300px;
+}
+.se2_ota_bola_img{
+    width: 704px;
+    height: 300px;
+}
+.se2_ota_bola2{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 416px;
+    height: 300px;
+}
+.se2_ota_bola_h2{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: #67B900;
+}
+.se2_ota_bola_p{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+color: #000000;
+padding-top: 28px;  
+}
+.se2_ota_bola_btn{
+    width: 109px;
+    height: 55px;
+    background-color: #76B900;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: #000000;
+    border: none;
+}
+.se2_ota_bola2_buton{
+    margin-top: 58px;
+    background-color: #76B900;
+    border: none;
+    width: 233px;
+    height: 62px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: #000000;
+}

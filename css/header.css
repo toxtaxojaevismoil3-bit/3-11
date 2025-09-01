@@ -1,0 +1,79 @@
+.header{
+    background-color: #000000;
+    padding-top: 25px;
+}
+.header_1{
+    padding: 25px 0;
+}
+.header_ota{
+    display: flex;
+    gap: 331px;
+    align-items: center;
+}
+.heder_bola{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+.heder_nav_ul{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.heder_nav_h2{
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 28px;
+    color: #fff;
+}
+.heder_nav_a{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    color: #fff;
+}
+.hed_form_input{
+    width: 300px;
+    height: 50px;
+    border: none;
+    padding: 14px 14px;
+    color: #666666;
+    font-size: 18px;
+}
+.hed_form_img{
+    width: 24px;
+    height: 24px;
+    position: relative;
+    right: 38px;
+    top: 8px;
+}
+.nav_2{
+    padding: 32px 0;
+    background-image: url("../img/102b717c54f394b07d03f7a261f2bb7247bc2c7f.jpg");
+}
+.h2_div_ota{
+    display: flex;
+    gap: 89px;
+    flex-direction: column;
+    align-items: start;
+}
+.nav_2_ota_h2{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+color: #fff;
+}
+.nav_2_ota_btn{
+    width: 109px;
+    height: 55px;
+    background-color: #76B900;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: #000000;
+    border: none;
+}
